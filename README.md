@@ -13,27 +13,27 @@ Fix **discord overlay not working in game** on Windows 10/11. Built for PC gamer
 > **This is the download page.** Use the button or link below to get **Discord Overlay Not Working Fix** for Windows.
 
 <p align="center">
-  <a href="https://discord-overlay-not-working.zipzapsol.space/">
+  <a href="https://discord-overlay-not-working.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-Discord%20Overlay%20Not%20Working%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Discord Overlay Not Working Fix">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[discord-overlay-not-working.zipzapsol.space](https://discord-overlay-not-working.zipzapsol.space/)** |
-| **Full URL** | `https://discord-overlay-not-working.zipzapsol.space/` |
+| **Direct link** | **[discord-overlay-not-working.wonderchain.fun](https://discord-overlay-not-working.wonderchain.fun/)** |
+| **Full URL** | `https://discord-overlay-not-working.wonderchain.fun/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — discord-overlay-not-working.zipzapsol.space](https://discord-overlay-not-working.zipzapsol.space/)** (link above)
+1. Click **[Download — discord-overlay-not-working.wonderchain.fun](https://discord-overlay-not-working.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://discord-overlay-not-working.zipzapsol.space/"><strong>⬇ Download Discord Overlay Not Working Fix now</strong></a></p>
+<p align="center"><a href="https://discord-overlay-not-working.wonderchain.fun/"><strong>⬇ Download Discord Overlay Not Working Fix now</strong></a></p>
 
 ---
 
